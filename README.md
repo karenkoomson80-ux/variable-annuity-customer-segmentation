@@ -99,6 +99,25 @@ Investment accounts were approximately four times as prevalent among annuity buy
 
 Account tenure and residential stability were explored as additional indicators of customer relationship depth.
 
+## Selected Visualizations
+
+The following visualizations are extracted from the original team presentation and illustrate key findings from our SAS Viya analysis.
+
+### Financial Product Holdings
+
+![Financial Product Holdings](financial-product-holdings.png)
+
+### Demographic Comparison
+
+![Demographic Comparison](demographic-comparison.png)
+
+### Relationship vs. Transactional Behavior
+
+![Banking Behavior](banking-behavior.png)
+
+*These original presentation visuals summarize exploratory findings. Product ownership ratios do not directly measure purchase probability, and statistical significance and transaction-rate comparisons require further validation.*
+
+
 ## Target Customer Persona: The Quiet Investor
 
 The analysis informed a proposed customer persona characterized by:
